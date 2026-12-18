@@ -44,3 +44,4 @@ Check everything (format, lint, types, tests): `pnpm verify`.
 - **Deploy:** pushing `main` deploys through Dokploy. Railpack builds from the repo; the start command is `node src/server.ts` (Node runs the TypeScript directly), set in `railpack.json`.
 - **Check after deploy:** a `POST` to `/been-a-while` returns `204` and the email arrives. Logs only ever show startup and `send failed: <error name>`.
 - **Dependabot** opens weekly update PRs and security alerts.
+- **Feedback stops arriving:** check the Resend dashboard (Emails), the Dokploy logs for `send failed`, and Cloudflare Security Events for challenges or blocks on `app-feedback.romitraj.dev`. The app treats anything but `2xx` as not sent and keeps the user's text.
