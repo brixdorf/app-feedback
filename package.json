@@ -1,0 +1,23 @@
+{
+  "name": "app-feedback",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.ts",
+    "verify": "vp check && vp test"
+  },
+  "dependencies": {
+    "resend": "6.47.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "fast-check": "5.0.0",
+    "typescript": "7.0.2",
+    "vite-plus": "1.11.0"
+  },
+  "engines": {
+    "node": "26.15.1"
+  },
+  "packageManager": "pnpm@12.29.0"
+}
