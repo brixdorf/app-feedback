@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       resend:
-        specifier: 6.47.0
-        version: 6.47.0
+        specifier: 6.50.1
+        version: 6.50.1
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -1109,8 +1109,8 @@ packages:
   react-is@17.0.2:
     resolution: {integrity: sha512-w2GsyukL62IJnlaff/nRegPQR94C/XXamvMWmSHRJ4y7Ts/4ocGRmTHvOs8PSE6pB3dWOrD/nueuU5sduBsQ4w==}
 
-  resend@6.47.0:
-    resolution: {integrity: sha512-/q7htWn8LinnhiMea2J08OUGBGEl/POCiwJ6V6qVu4Wqu1QQcEImcgWTiBCArHb/B1ek217fK1PsEht2PIAMGA==}
+  resend@6.50.1:
+    resolution: {integrity: sha512-y5wL+8GbC6cMWps9UmUCDunYOW9RP2WD3Zefz/s4aH4CcN4HdybhbF1+QvKOcI0VlIg/edBZpV0/ey5r8XC1XQ==}
     engines: {node: '>=20'}
     peerDependencies:
       '@react-email/render': '*'
@@ -1834,7 +1834,7 @@ snapshots:
 
   react-is@17.0.2: {}
 
-  resend@6.47.0:
+  resend@6.50.1:
     dependencies:
       postal-mime: 2.7.6
       standardwebhooks: 1.1.1
